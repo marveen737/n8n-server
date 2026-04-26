@@ -1,0 +1,17 @@
+app = "n8n-automation"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  N8N_PORT = "5678"
+
+[[services]]
+  internal_port = 5678
+  protocol = "tcp"
+
+  [[services.ports]]
+    port = 80
+
+  [[services.ports]]
+    port = 443
