@@ -1,4 +1,4 @@
-app = "n8n-automation"
+app = "n8n marv"
 
 [build]
   dockerfile = "Dockerfile"
